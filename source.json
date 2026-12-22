@@ -1,0 +1,23 @@
+{
+  "name": "王的软件源",
+  "message": "个人自用源，由 Muse 维护。所有 IPA 均链接到官方 GitHub Release，未签名，需用自己的证书在全能签签名安装。",
+  "identifier": "wang.ipa.source",
+  "sourceURL": "https://raw.githubusercontent.com/lujianw161-dev/wang-ipa-source/main/source.json",
+  "apps": [
+    {
+      "name": "GestaltX",
+      "type": "1",
+      "bundleIdentifier": "com.huami.gestultx",
+      "version": "1.2.4",
+      "build": 12230121,
+      "minimumOSVersion": "27.0",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "GestaltX v1.2.4（Build 12230121）\n修复 iOS 27.3.1 上 App Group 容器路径切换后 MobileGestalt token 获取失败的问题；改进 LiveContainer 处理；移除 iOS 27.3+ 竞态失败后无效的旧回退逻辑。\n官方仓库：https://github.com/huami1314/GestaltX\n未签名 IPA，需用自己的证书签名安装，证书需支持 App Group。",
+      "lock": "0",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "isLanZouCloud": "0",
+      "size": "7142403",
+      "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a"
+    }
+  ]
+}
