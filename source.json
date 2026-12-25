@@ -18,6 +18,21 @@
       "isLanZouCloud": "0",
       "size": "7142403",
       "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a"
+    },
+    {
+      "name": "Facet",
+      "type": "1",
+      "bundleIdentifier": "com.huami.facet",
+      "version": "0.2.6",
+      "build": 1,
+      "minimumOSVersion": "26.0",
+      "versionDate": "2026-12-20T00:00:00Z",
+      "versionDescription": "Facet v0.2.6，GestaltX 同作者的系统美化工具：钱包卡面、应用图标、红点角标、状态栏、相机开关、AirDrop 常开、液态玻璃调整。\n支持 iOS 26.0-27.4 beta，不需要 App Group。\n官方仓库：https://github.com/huami1314/Facet\n未签名 IPA，需用自己的证书签名安装。",
+      "lock": "0",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "isLanZouCloud": "0",
+      "size": "2621336",
+      "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978"
     }
   ]
 }
