@@ -33,6 +33,21 @@
       "isLanZouCloud": "0",
       "size": "2621336",
       "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978"
+    },
+    {
+      "name": "GestaltEdit",
+      "type": "1",
+      "bundleIdentifier": "me.ssus.gestaltedit1",
+      "version": "3.0.4",
+      "build": 18,
+      "minimumOSVersion": "27.0",
+      "versionDate": "2026-12-24T14:35:12Z",
+      "versionDescription": "GestaltEdit v3.0.4，MobileGestalt 编辑器：能力预设、字段编辑、备份还原，可改灵动岛、开机声、充电上限、Siri AI 区域等。\n要求 iOS 27.0 以上、开发者模式、证书支持 App Group。改错可能要刷机，先备份，一次改一个。\n官方仓库：https://github.com/frs0n/GestaltEdit\n未签名 IPA，需用自己的证书签名安装。",
+      "lock": "0",
+      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+      "isLanZouCloud": "0",
+      "size": "6031105",
+      "sha256": "1c6aac943c8aff50d55bdd7b0d9cf5797006e8995576cd8926a7a3038f720553"
     }
   ]
 }
